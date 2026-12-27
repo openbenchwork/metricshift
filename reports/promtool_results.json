@@ -1,0 +1,1779 @@
+{
+  "cases": [
+    {
+      "id": "c001",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": true
+    },
+    {
+      "id": "c002",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": true
+    },
+    {
+      "id": "c003",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": true
+    },
+    {
+      "id": "c004",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": true
+    },
+    {
+      "id": "c005",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": true
+    },
+    {
+      "id": "c006",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": true
+    },
+    {
+      "id": "c007",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": true
+    },
+    {
+      "id": "c008",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": true
+    },
+    {
+      "id": "c009",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": true
+    },
+    {
+      "id": "c010",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": true
+    },
+    {
+      "id": "c011",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c012",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c013",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c014",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c015",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c016",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c017",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c018",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c019",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c020",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c021",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c022",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c023",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c024",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c025",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c026",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": true
+    },
+    {
+      "id": "c027",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": true
+    },
+    {
+      "id": "c028",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": true
+    },
+    {
+      "id": "c029",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": true
+    },
+    {
+      "id": "c030",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": true
+    },
+    {
+      "id": "c031",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c032",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c033",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c034",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c035",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c036",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": true
+    },
+    {
+      "id": "c037",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": true
+    },
+    {
+      "id": "c038",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": true
+    },
+    {
+      "id": "c039",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": true
+    },
+    {
+      "id": "c040",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": true
+    },
+    {
+      "id": "c041",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": true
+    },
+    {
+      "id": "c042",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": true
+    },
+    {
+      "id": "c043",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": true
+    },
+    {
+      "id": "c044",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": true
+    },
+    {
+      "id": "c045",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": true
+    },
+    {
+      "id": "c046",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": true
+    },
+    {
+      "id": "c047",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": true
+    },
+    {
+      "id": "c048",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": true
+    },
+    {
+      "id": "c049",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": true
+    },
+    {
+      "id": "c050",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": true
+    },
+    {
+      "id": "c051",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": true
+    },
+    {
+      "id": "c052",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": true
+    },
+    {
+      "id": "c053",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": true
+    },
+    {
+      "id": "c054",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": true
+    },
+    {
+      "id": "c055",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": true
+    },
+    {
+      "id": "c056",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c057",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c058",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c059",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c060",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c061",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": true
+    },
+    {
+      "id": "c062",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": true
+    },
+    {
+      "id": "c063",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": true
+    },
+    {
+      "id": "c064",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": true
+    },
+    {
+      "id": "c065",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": true
+    },
+    {
+      "id": "c066",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": true
+    },
+    {
+      "id": "c067",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": true
+    },
+    {
+      "id": "c068",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": true
+    },
+    {
+      "id": "c069",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": true
+    },
+    {
+      "id": "c070",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": true
+    },
+    {
+      "id": "c071",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": true
+    },
+    {
+      "id": "c072",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": true
+    },
+    {
+      "id": "c073",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": true
+    },
+    {
+      "id": "c074",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": true
+    },
+    {
+      "id": "c075",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": true
+    },
+    {
+      "id": "c076",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": true
+    },
+    {
+      "id": "c077",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": true
+    },
+    {
+      "id": "c078",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": true
+    },
+    {
+      "id": "c079",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": true
+    },
+    {
+      "id": "c080",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": true
+    },
+    {
+      "id": "c081",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c082",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c083",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c084",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c085",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c086",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c087",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c088",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c089",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c090",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c091",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c092",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c093",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c094",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c095",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c096",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c097",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c098",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c099",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c100",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c101",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c102",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c103",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c104",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c105",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c106",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c107",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c108",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c109",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c110",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c111",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c112",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c113",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c114",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c115",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c116",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c117",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c118",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c119",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c120",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c121",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c122",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c123",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c124",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c125",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c126",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c127",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c128",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c129",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c130",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c131",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c132",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c133",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c134",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c135",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c136",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c137",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c138",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c139",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c140",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c141",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c142",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c143",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c144",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c145",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c146",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c147",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c148",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c149",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c150",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c151",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c152",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c153",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c154",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c155",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c156",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c157",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c158",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c159",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c160",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c161",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c162",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c163",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c164",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c165",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c166",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c167",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c168",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c169",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c170",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c171",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c172",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c173",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c174",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c175",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c176",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c177",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c178",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c179",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c180",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c181",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c182",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c183",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c184",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c185",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c186",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c187",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c188",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c189",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c190",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "keda",
+      "unit_changed": false
+    },
+    {
+      "id": "c191",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_adapter",
+      "unit_changed": false
+    },
+    {
+      "id": "c192",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c193",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    },
+    {
+      "id": "c194",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "prometheus_rules",
+      "unit_changed": false
+    },
+    {
+      "id": "c195",
+      "identical": true,
+      "mixed_passed": true,
+      "new_passed": true,
+      "old_passed": true,
+      "source_format": "grafana",
+      "unit_changed": false
+    }
+  ],
+  "counts": {
+    "identical": 195,
+    "mixed": 195,
+    "new": 195,
+    "old": 195
+  },
+  "holdout_safe_change_ids": [],
+  "holdout_safe_changes": 0,
+  "holdout_safe_rewrites": 19,
+  "holdout_sha256": "638c8e4b15b2a34e2096dfbca9a682c17ad5d46236d0f60744d0750e67819007",
+  "holdout_total": 20,
+  "identical_rate": 1.0,
+  "minimum_cases": 150,
+  "minimum_unit_cases": 40,
+  "passed": true,
+  "promtool_version": "3.17.0",
+  "required_rate": 0.98,
+  "schema_version": 1,
+  "total_cases": 195,
+  "unit_change_cases": 55
+}

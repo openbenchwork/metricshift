@@ -1,0 +1,24 @@
+rule_files:
+- rules.yml
+evaluation_interval: 1m
+tests:
+- name: c098-old
+  interval: 1m
+  input_series:
+  - series: DCGM_FI_PROF_GR_ENGINE_ACTIVE{instance="gpu-1"}
+    values: 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95
+  alert_rule_test:
+  - eval_time: 10m
+    alertname: MS_c098
+    exp_alerts:
+    - exp_labels:
+        severity: warning
+        instance: gpu-1
+      exp_annotations:
+        summary: metricshift case c098
+  promql_expr_test:
+  - expr: ms_c098_sum
+    eval_time: 10m
+    exp_samples:
+    - labels: ms_c098_sum
+      value: 0.95

@@ -1,0 +1,43 @@
+[project]
+name = "metricshift"
+version = "0.1.0"
+description = "Versioned metric catalogs and a unit-aware rewriter for AI-serving alert rules, dashboards and autoscalers"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+authors = [{ name = "openbenchwork" }]
+dependencies = [
+  "PyYAML>=6.0.2,<7",
+]
+
+[project.scripts]
+metricshift = "metricshift.cli:main"
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/metricshift"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = [
+  "live: exercises the pinned real promtool binary and pinned runtime sources",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = [".runtime", ".venv", "dist", "build"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+
+[dependency-groups]
+dev = [
+  "pytest>=8.3,<9",
+  "ruff>=0.9,<1",
+]

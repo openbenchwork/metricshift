@@ -1,0 +1,1325 @@
+{
+  "cases": [
+    {
+      "description": "GPU util ratio conversion in avg-by arithmetic",
+      "expected_alerts": {
+        "mixed": [
+          {
+            "gpu": "0",
+            "severity": "warning"
+          },
+          {
+            "gpu": "1",
+            "severity": "warning"
+          }
+        ],
+        "new": [
+          {
+            "gpu": "0",
+            "severity": "warning"
+          }
+        ],
+        "old": [
+          {
+            "gpu": "0",
+            "severity": "warning"
+          }
+        ]
+      },
+      "id": "h01",
+      "operator": ">",
+      "series": {
+        "mixed": [
+          {
+            "labels": {
+              "gpu": "0"
+            },
+            "metric": "DCGM_FI_DEV_GPU_UTIL",
+            "values": "95 95 95 95 95 95 95 95 95 95 95"
+          },
+          {
+            "labels": {
+              "gpu": "1"
+            },
+            "metric": "DCGM_FI_DEV_GPU_UTIL_RATIO",
+            "values": "0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95"
+          }
+        ],
+        "new": [
+          {
+            "labels": {
+              "gpu": "0"
+            },
+            "metric": "DCGM_FI_DEV_GPU_UTIL_RATIO",
+            "values": "0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95"
+          }
+        ],
+        "old": [
+          {
+            "labels": {
+              "gpu": "0"
+            },
+            "metric": "DCGM_FI_DEV_GPU_UTIL",
+            "values": "95 95 95 95 95 95 95 95 95 95 95"
+          }
+        ]
+      },
+      "threshold": 5000,
+      "value_expr": "avg by (gpu) (DCGM_FI_DEV_GPU_UTIL) * 100"
+    },
+    {
+      "description": "GPU util ratio conversion respects non-firing threshold",
+      "expected_alerts": {
+        "mixed": [],
+        "new": [],
+        "old": []
+      },
+      "id": "h02",
+      "operator": ">",
+      "series": {
+        "mixed": [
+          {
+            "labels": {
+              "instance": "gpu-old"
+            },
+            "metric": "DCGM_FI_DEV_GPU_UTIL",
+            "values": "50 50 50 50 50 50 50 50 50 50 50"
+          },
+          {
+            "labels": {
+              "instance": "gpu-new"
+            },
+            "metric": "DCGM_FI_DEV_GPU_UTIL_RATIO",
+            "values": "0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5"
+          }
+        ],
+        "new": [
+          {
+            "labels": {
+              "instance": "gpu-1"
+            },
+            "metric": "DCGM_FI_DEV_GPU_UTIL_RATIO",
+            "values": "0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5"
+          }
+        ],
+        "old": [
+          {
+            "labels": {
+              "instance": "gpu-1"
+            },
+            "metric": "DCGM_FI_DEV_GPU_UTIL",
+            "values": "50 50 50 50 50 50 50 50 50 50 50"
+          }
+        ]
+      },
+      "threshold": 80,
+      "value_expr": "max(DCGM_FI_DEV_GPU_UTIL)"
+    },
+    {
+      "description": "MiB to bytes conversion with division",
+      "expected_alerts": {
+        "mixed": [
+          {
+            "instance": "gpu-old",
+            "severity": "warning"
+          },
+          {
+            "instance": "gpu-new",
+            "severity": "warning"
+          }
+        ],
+        "new": [
+          {
+            "instance": "gpu-a",
+            "severity": "warning"
+          }
+        ],
+        "old": [
+          {
+            "instance": "gpu-a",
+            "severity": "warning"
+          }
+        ]
+      },
+      "id": "h03",
+      "operator": ">",
+      "series": {
+        "mixed": [
+          {
+            "labels": {
+              "instance": "gpu-old"
+            },
+            "metric": "DCGM_FI_DEV_FB_USED",
+            "values": "24000 24000 24000 24000 24000 24000 24000 24000 24000 24000 24000"
+          },
+          {
+            "labels": {
+              "instance": "gpu-new"
+            },
+            "metric": "DCGM_FI_DEV_FB_USED_BYTES",
+            "values": "25165824000 25165824000 25165824000 25165824000 25165824000 25165824000 25165824000 25165824000 25165824000 25165824000 25165824000"
+          }
+        ],
+        "new": [
+          {
+            "labels": {
+              "instance": "gpu-a"
+            },
+            "metric": "DCGM_FI_DEV_FB_USED_BYTES",
+            "values": "25165824000 25165824000 25165824000 25165824000 25165824000 25165824000 25165824000 25165824000 25165824000 25165824000 25165824000"
+          }
+        ],
+        "old": [
+          {
+            "labels": {
+              "instance": "gpu-a"
+            },
+            "metric": "DCGM_FI_DEV_FB_USED",
+            "values": "24000 24000 24000 24000 24000 24000 24000 24000 24000 24000 24000"
+          }
+        ]
+      },
+      "threshold": 20,
+      "value_expr": "DCGM_FI_DEV_FB_USED{instance=~\"gpu-.*\"} / 1024"
+    },
+    {
+      "description": "MHz to Hz conversion with nested arithmetic",
+      "expected_alerts": {
+        "mixed": [
+          {
+            "instance": "gpu-old",
+            "severity": "warning"
+          },
+          {
+            "instance": "gpu-new",
+            "severity": "warning"
+          }
+        ],
+        "new": [
+          {
+            "instance": "gpu-a",
+            "severity": "warning"
+          }
+        ],
+        "old": [
+          {
+            "instance": "gpu-a",
+            "severity": "warning"
+          }
+        ]
+      },
+      "id": "h04",
+      "operator": ">",
+      "series": {
+        "mixed": [
+          {
+            "labels": {
+              "instance": "gpu-old"
+            },
+            "metric": "DCGM_FI_DEV_SM_CLOCK",
+            "values": "1500 1500 1500 1500 1500 1500 1500 1500 1500 1500 1500"
+          },
+          {
+            "labels": {
+              "instance": "gpu-new"
+            },
+            "metric": "DCGM_FI_DEV_SM_CLOCK_HERTZ",
+            "values": "1500000000 1500000000 1500000000 1500000000 1500000000 1500000000 1500000000 1500000000 1500000000 1500000000 1500000000"
+          }
+        ],
+        "new": [
+          {
+            "labels": {
+              "instance": "gpu-a"
+            },
+            "metric": "DCGM_FI_DEV_SM_CLOCK_HERTZ",
+            "values": "1500000000 1500000000 1500000000 1500000000 1500000000 1500000000 1500000000 1500000000 1500000000 1500000000 1500000000"
+          }
+        ],
+        "old": [
+          {
+            "labels": {
+              "instance": "gpu-a"
+            },
+            "metric": "DCGM_FI_DEV_SM_CLOCK",
+            "values": "1500 1500 1500 1500 1500 1500 1500 1500 1500 1500 1500"
+          }
+        ]
+      },
+      "threshold": 1.2,
+      "value_expr": "DCGM_FI_DEV_SM_CLOCK{instance=~\"gpu-.*\"} / 1000"
+    },
+    {
+      "description": "mJ to J conversion inside increase range function",
+      "expected_alerts": {
+        "mixed": [
+          {
+            "instance": "gpu-old",
+            "severity": "warning"
+          },
+          {
+            "instance": "gpu-new",
+            "severity": "warning"
+          }
+        ],
+        "new": [
+          {
+            "instance": "gpu-a",
+            "severity": "warning"
+          }
+        ],
+        "old": [
+          {
+            "instance": "gpu-a",
+            "severity": "warning"
+          }
+        ]
+      },
+      "id": "h05",
+      "operator": ">",
+      "series": {
+        "mixed": [
+          {
+            "labels": {
+              "instance": "gpu-old"
+            },
+            "metric": "DCGM_FI_DEV_TOTAL_ENERGY_CONSUMPTION",
+            "values": "0 600 1200 1800 2400 3000 3600 4200 4800 5400 6000"
+          },
+          {
+            "labels": {
+              "instance": "gpu-new"
+            },
+            "metric": "DCGM_FI_DEV_GPU_ENERGY_JOULES_TOTAL",
+            "values": "0.0 0.6 1.2 1.8 2.4 3.0 3.6 4.2 4.8 5.4 6.0"
+          }
+        ],
+        "new": [
+          {
+            "labels": {
+              "instance": "gpu-a"
+            },
+            "metric": "DCGM_FI_DEV_GPU_ENERGY_JOULES_TOTAL",
+            "values": "0.0 0.6 1.2 1.8 2.4 3.0 3.6 4.2 4.8 5.4 6.0"
+          }
+        ],
+        "old": [
+          {
+            "labels": {
+              "instance": "gpu-a"
+            },
+            "metric": "DCGM_FI_DEV_TOTAL_ENERGY_CONSUMPTION",
+            "values": "0 600 1200 1800 2400 3000 3600 4200 4800 5400 6000"
+          }
+        ]
+      },
+      "threshold": 2500,
+      "value_expr": "increase(DCGM_FI_DEV_TOTAL_ENERGY_CONSUMPTION{instance=~\"gpu-.*\"}[5m])"
+    },
+    {
+      "description": "mJ to J conversion inside rate range function",
+      "expected_alerts": {
+        "mixed": [
+          {
+            "instance": "gpu-old",
+            "severity": "warning"
+          },
+          {
+            "instance": "gpu-new",
+            "severity": "warning"
+          }
+        ],
+        "new": [
+          {
+            "instance": "gpu-a",
+            "severity": "warning"
+          }
+        ],
+        "old": [
+          {
+            "instance": "gpu-a",
+            "severity": "warning"
+          }
+        ]
+      },
+      "id": "h06",
+      "operator": ">",
+      "series": {
+        "mixed": [
+          {
+            "labels": {
+              "instance": "gpu-old"
+            },
+            "metric": "DCGM_FI_DEV_TOTAL_ENERGY_CONSUMPTION",
+            "values": "0 6000 12000 18000 24000 30000 36000 42000 48000 54000 60000"
+          },
+          {
+            "labels": {
+              "instance": "gpu-new"
+            },
+            "metric": "DCGM_FI_DEV_GPU_ENERGY_JOULES_TOTAL",
+            "values": "0 6 12 18 24 30 36 42 48 54 60"
+          }
+        ],
+        "new": [
+          {
+            "labels": {
+              "instance": "gpu-a"
+            },
+            "metric": "DCGM_FI_DEV_GPU_ENERGY_JOULES_TOTAL",
+            "values": "0 6 12 18 24 30 36 42 48 54 60"
+          }
+        ],
+        "old": [
+          {
+            "labels": {
+              "instance": "gpu-a"
+            },
+            "metric": "DCGM_FI_DEV_TOTAL_ENERGY_CONSUMPTION",
+            "values": "0 6000 12000 18000 24000 30000 36000 42000 48000 54000 60000"
+          }
+        ]
+      },
+      "threshold": 50,
+      "value_expr": "rate(DCGM_FI_DEV_TOTAL_ENERGY_CONSUMPTION{instance=~\"gpu-.*\"}[5m])"
+    },
+    {
+      "description": "Power metric rename plus driver label rename",
+      "expected_alerts": {
+        "mixed": [
+          {
+            "DCGM_FI_DRIVER_VERSION": "550.54",
+            "instance": "gpu-old",
+            "severity": "warning"
+          },
+          {
+            "DCGM_FI_SYSTEM_DRIVER_VERSION": "550.54",
+            "instance": "gpu-new",
+            "severity": "warning"
+          }
+        ],
+        "new": [
+          {
+            "DCGM_FI_SYSTEM_DRIVER_VERSION": "550.54",
+            "instance": "gpu-a",
+            "severity": "warning"
+          }
+        ],
+        "old": [
+          {
+            "DCGM_FI_DRIVER_VERSION": "550.54",
+            "instance": "gpu-a",
+            "severity": "warning"
+          }
+        ]
+      },
+      "id": "h07",
+      "operator": ">",
+      "series": {
+        "mixed": [
+          {
+            "labels": {
+              "DCGM_FI_DRIVER_VERSION": "550.54",
+              "instance": "gpu-old"
+            },
+            "metric": "DCGM_FI_DEV_POWER_USAGE",
+            "values": "350 350 350 350 350 350 350 350 350 350 350"
+          },
+          {
+            "labels": {
+              "DCGM_FI_SYSTEM_DRIVER_VERSION": "550.54",
+              "instance": "gpu-new"
+            },
+            "metric": "DCGM_FI_DEV_BOARD_POWER_WATTS",
+            "values": "350 350 350 350 350 350 350 350 350 350 350"
+          }
+        ],
+        "new": [
+          {
+            "labels": {
+              "DCGM_FI_SYSTEM_DRIVER_VERSION": "550.54",
+              "instance": "gpu-a"
+            },
+            "metric": "DCGM_FI_DEV_BOARD_POWER_WATTS",
+            "values": "350 350 350 350 350 350 350 350 350 350 350"
+          }
+        ],
+        "old": [
+          {
+            "labels": {
+              "DCGM_FI_DRIVER_VERSION": "550.54",
+              "instance": "gpu-a"
+            },
+            "metric": "DCGM_FI_DEV_POWER_USAGE",
+            "values": "350 350 350 350 350 350 350 350 350 350 350"
+          }
+        ]
+      },
+      "threshold": 300,
+      "value_expr": "DCGM_FI_DEV_POWER_USAGE{instance=~\"gpu-.*\", DCGM_FI_DRIVER_VERSION=\"550.54\"}"
+    },
+    {
+      "description": "Label-only rename on unchanged metric",
+      "expected_alerts": {
+        "mixed": [
+          {
+            "DCGM_FI_DRIVER_VERSION": "550.54",
+            "instance": "gpu-old",
+            "severity": "warning"
+          },
+          {
+            "DCGM_FI_SYSTEM_DRIVER_VERSION": "550.54",
+            "instance": "gpu-new",
+            "severity": "warning"
+          }
+        ],
+        "new": [
+          {
+            "DCGM_FI_SYSTEM_DRIVER_VERSION": "550.54",
+            "instance": "gpu-a",
+            "severity": "warning"
+          }
+        ],
+        "old": [
+          {
+            "DCGM_FI_DRIVER_VERSION": "550.54",
+            "instance": "gpu-a",
+            "severity": "warning"
+          }
+        ]
+      },
+      "id": "h08",
+      "operator": "==",
+      "series": {
+        "mixed": [
+          {
+            "labels": {
+              "DCGM_FI_DRIVER_VERSION": "550.54",
+              "instance": "gpu-old"
+            },
+            "metric": "DCGM_FI_DEV_VGPU_LICENSE_STATUS",
+            "values": "1 1 1 1 1 1 1 1 1 1 1"
+          },
+          {
+            "labels": {
+              "DCGM_FI_SYSTEM_DRIVER_VERSION": "550.54",
+              "instance": "gpu-new"
+            },
+            "metric": "DCGM_FI_DEV_VGPU_LICENSE_STATUS",
+            "values": "1 1 1 1 1 1 1 1 1 1 1"
+          }
+        ],
+        "new": [
+          {
+            "labels": {
+              "DCGM_FI_SYSTEM_DRIVER_VERSION": "550.54",
+              "instance": "gpu-a"
+            },
+            "metric": "DCGM_FI_DEV_VGPU_LICENSE_STATUS",
+            "values": "1 1 1 1 1 1 1 1 1 1 1"
+          }
+        ],
+        "old": [
+          {
+            "labels": {
+              "DCGM_FI_DRIVER_VERSION": "550.54",
+              "instance": "gpu-a"
+            },
+            "metric": "DCGM_FI_DEV_VGPU_LICENSE_STATUS",
+            "values": "1 1 1 1 1 1 1 1 1 1 1"
+          }
+        ]
+      },
+      "threshold": 1,
+      "value_expr": "DCGM_FI_DEV_VGPU_LICENSE_STATUS{instance=~\"gpu-.*\", DCGM_FI_DRIVER_VERSION=\"550.54\"}"
+    },
+    {
+      "description": "dcgm-exporter 4.10 profiling rename same units",
+      "expected_alerts": {
+        "mixed": [
+          {
+            "instance": "gpu-old",
+            "severity": "warning"
+          },
+          {
+            "instance": "gpu-new",
+            "severity": "warning"
+          }
+        ],
+        "new": [
+          {
+            "instance": "gpu-a",
+            "severity": "warning"
+          }
+        ],
+        "old": [
+          {
+            "instance": "gpu-a",
+            "severity": "warning"
+          }
+        ]
+      },
+      "id": "h09",
+      "operator": ">",
+      "series": {
+        "mixed": [
+          {
+            "labels": {
+              "instance": "gpu-old"
+            },
+            "metric": "DCGM_FI_PROF_PCIE_TX_BYTES",
+            "values": "2000000000 2000000000 2000000000 2000000000 2000000000 2000000000 2000000000 2000000000 2000000000 2000000000 2000000000"
+          },
+          {
+            "labels": {
+              "instance": "gpu-new"
+            },
+            "metric": "DCGM_FI_PROF_PCIE_TX_BYTES_PER_SECOND",
+            "values": "2000000000 2000000000 2000000000 2000000000 2000000000 2000000000 2000000000 2000000000 2000000000 2000000000 2000000000"
+          }
+        ],
+        "new": [
+          {
+            "labels": {
+              "instance": "gpu-a"
+            },
+            "metric": "DCGM_FI_PROF_PCIE_TX_BYTES_PER_SECOND",
+            "values": "2000000000 2000000000 2000000000 2000000000 2000000000 2000000000 2000000000 2000000000 2000000000 2000000000 2000000000"
+          }
+        ],
+        "old": [
+          {
+            "labels": {
+              "instance": "gpu-a"
+            },
+            "metric": "DCGM_FI_PROF_PCIE_TX_BYTES",
+            "values": "2000000000 2000000000 2000000000 2000000000 2000000000 2000000000 2000000000 2000000000 2000000000 2000000000 2000000000"
+          }
+        ]
+      },
+      "threshold": 1000000000,
+      "value_expr": "DCGM_FI_PROF_PCIE_TX_BYTES{instance=~\"gpu-.*\"}"
+    },
+    {
+      "description": "SGLang underscore prefix alias inside rate",
+      "expected_alerts": {
+        "mixed": [
+          {
+            "model_name": "m-old",
+            "severity": "warning"
+          },
+          {
+            "model_name": "m-new",
+            "severity": "warning"
+          }
+        ],
+        "new": [
+          {
+            "model_name": "m",
+            "severity": "warning"
+          }
+        ],
+        "old": [
+          {
+            "model_name": "m",
+            "severity": "warning"
+          }
+        ]
+      },
+      "id": "h10",
+      "operator": ">",
+      "series": {
+        "mixed": [
+          {
+            "labels": {
+              "model_name": "m-old"
+            },
+            "metric": "sglang_prompt_tokens_total",
+            "values": "0 600 1200 1800 2400 3000 3600 4200 4800 5400 6000"
+          },
+          {
+            "labels": {
+              "model_name": "m-new"
+            },
+            "metric": "sglang:prompt_tokens_total",
+            "values": "0 600 1200 1800 2400 3000 3600 4200 4800 5400 6000"
+          }
+        ],
+        "new": [
+          {
+            "labels": {
+              "model_name": "m"
+            },
+            "metric": "sglang:prompt_tokens_total",
+            "values": "0 600 1200 1800 2400 3000 3600 4200 4800 5400 6000"
+          }
+        ],
+        "old": [
+          {
+            "labels": {
+              "model_name": "m"
+            },
+            "metric": "sglang_prompt_tokens_total",
+            "values": "0 600 1200 1800 2400 3000 3600 4200 4800 5400 6000"
+          }
+        ]
+      },
+      "threshold": 5,
+      "value_expr": "rate(sglang_prompt_tokens_total{model_name=~\"m.*\"}[5m])"
+    },
+    {
+      "description": "SGLang prefix alias inside sum by",
+      "expected_alerts": {
+        "mixed": [
+          {
+            "namespace": "ns",
+            "severity": "warning"
+          }
+        ],
+        "new": [
+          {
+            "namespace": "ns",
+            "severity": "warning"
+          }
+        ],
+        "old": [
+          {
+            "namespace": "ns",
+            "severity": "warning"
+          }
+        ]
+      },
+      "id": "h11",
+      "operator": ">",
+      "series": {
+        "mixed": [
+          {
+            "labels": {
+              "namespace": "ns",
+              "pod": "old"
+            },
+            "metric": "sglang_num_queue_reqs",
+            "values": "10 10 10 10 10 10 10 10 10 10 10"
+          },
+          {
+            "labels": {
+              "namespace": "ns",
+              "pod": "new"
+            },
+            "metric": "sglang:num_queue_reqs",
+            "values": "10 10 10 10 10 10 10 10 10 10 10"
+          }
+        ],
+        "new": [
+          {
+            "labels": {
+              "namespace": "ns"
+            },
+            "metric": "sglang:num_queue_reqs",
+            "values": "10 10 10 10 10 10 10 10 10 10 10"
+          }
+        ],
+        "old": [
+          {
+            "labels": {
+              "namespace": "ns"
+            },
+            "metric": "sglang_num_queue_reqs",
+            "values": "10 10 10 10 10 10 10 10 10 10 10"
+          }
+        ]
+      },
+      "threshold": 5,
+      "value_expr": "sum(sglang_num_queue_reqs{namespace=\"ns\"}) by (namespace)"
+    },
+    {
+      "description": "vLLM gpu_cache rename inside avg_over_time range",
+      "expected_alerts": {
+        "mixed": [
+          {
+            "model_name": "m",
+            "pod": "old",
+            "severity": "warning"
+          },
+          {
+            "model_name": "m",
+            "pod": "new",
+            "severity": "warning"
+          }
+        ],
+        "new": [
+          {
+            "model_name": "m",
+            "severity": "warning"
+          }
+        ],
+        "old": [
+          {
+            "model_name": "m",
+            "severity": "warning"
+          }
+        ]
+      },
+      "id": "h12",
+      "operator": ">",
+      "series": {
+        "mixed": [
+          {
+            "labels": {
+              "model_name": "m",
+              "pod": "old"
+            },
+            "metric": "vllm:gpu_cache_usage_perc",
+            "values": "0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95"
+          },
+          {
+            "labels": {
+              "model_name": "m",
+              "pod": "new"
+            },
+            "metric": "vllm:kv_cache_usage_perc",
+            "values": "0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95"
+          }
+        ],
+        "new": [
+          {
+            "labels": {
+              "model_name": "m"
+            },
+            "metric": "vllm:kv_cache_usage_perc",
+            "values": "0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95"
+          }
+        ],
+        "old": [
+          {
+            "labels": {
+              "model_name": "m"
+            },
+            "metric": "vllm:gpu_cache_usage_perc",
+            "values": "0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95"
+          }
+        ]
+      },
+      "threshold": 0.8,
+      "value_expr": "avg_over_time(vllm:gpu_cache_usage_perc{model_name=\"m\"}[5m])"
+    },
+    {
+      "description": "vLLM histogram suffix rename inside sum by",
+      "expected_alerts": {
+        "mixed": [
+          {
+            "model_name": "m",
+            "severity": "warning"
+          }
+        ],
+        "new": [
+          {
+            "model_name": "m",
+            "severity": "warning"
+          }
+        ],
+        "old": [
+          {
+            "model_name": "m",
+            "severity": "warning"
+          }
+        ]
+      },
+      "id": "h13",
+      "operator": ">",
+      "series": {
+        "mixed": [
+          {
+            "labels": {
+              "model_name": "m",
+              "pod": "old"
+            },
+            "metric": "vllm:time_per_output_token_seconds_sum",
+            "values": "10 10 10 10 10 10 10 10 10 10 10"
+          },
+          {
+            "labels": {
+              "model_name": "m",
+              "pod": "new"
+            },
+            "metric": "vllm:inter_token_latency_seconds_sum",
+            "values": "10 10 10 10 10 10 10 10 10 10 10"
+          }
+        ],
+        "new": [
+          {
+            "labels": {
+              "model_name": "m"
+            },
+            "metric": "vllm:inter_token_latency_seconds_sum",
+            "values": "10 10 10 10 10 10 10 10 10 10 10"
+          }
+        ],
+        "old": [
+          {
+            "labels": {
+              "model_name": "m"
+            },
+            "metric": "vllm:time_per_output_token_seconds_sum",
+            "values": "10 10 10 10 10 10 10 10 10 10 10"
+          }
+        ]
+      },
+      "threshold": 5,
+      "value_expr": "sum(vllm:time_per_output_token_seconds_sum) by (model_name)"
+    },
+    {
+      "description": "absent() over renamed metric with present series",
+      "expected_alerts": {
+        "mixed": [],
+        "new": [],
+        "old": []
+      },
+      "id": "h14",
+      "operator": ">",
+      "series": {
+        "mixed": [
+          {
+            "labels": {
+              "instance": "gpu-a"
+            },
+            "metric": "DCGM_FI_DEV_GPU_TEMP",
+            "values": "60 60 60 60 60 60 60 60 60 60 60"
+          },
+          {
+            "labels": {
+              "instance": "gpu-a"
+            },
+            "metric": "DCGM_FI_DEV_GPU_TEMP_CELSIUS",
+            "values": "60 60 60 60 60 60 60 60 60 60 60"
+          }
+        ],
+        "new": [
+          {
+            "labels": {
+              "instance": "gpu-a"
+            },
+            "metric": "DCGM_FI_DEV_GPU_TEMP_CELSIUS",
+            "values": "60 60 60 60 60 60 60 60 60 60 60"
+          }
+        ],
+        "old": [
+          {
+            "labels": {
+              "instance": "gpu-a"
+            },
+            "metric": "DCGM_FI_DEV_GPU_TEMP",
+            "values": "60 60 60 60 60 60 60 60 60 60 60"
+          }
+        ]
+      },
+      "threshold": 0,
+      "value_expr": "absent(DCGM_FI_DEV_GPU_TEMP{instance=\"gpu-a\"})"
+    },
+    {
+      "description": "Unit conversion with offset modifier",
+      "expected_alerts": {
+        "mixed": [
+          {
+            "instance": "gpu-old",
+            "severity": "warning"
+          },
+          {
+            "instance": "gpu-new",
+            "severity": "warning"
+          }
+        ],
+        "new": [
+          {
+            "instance": "gpu-a",
+            "severity": "warning"
+          }
+        ],
+        "old": [
+          {
+            "instance": "gpu-a",
+            "severity": "warning"
+          }
+        ]
+      },
+      "id": "h15",
+      "operator": ">",
+      "series": {
+        "mixed": [
+          {
+            "labels": {
+              "instance": "gpu-old"
+            },
+            "metric": "DCGM_FI_DEV_GPU_UTIL",
+            "values": "95 95 95 95 95 95 95 95 95 95 95"
+          },
+          {
+            "labels": {
+              "instance": "gpu-new"
+            },
+            "metric": "DCGM_FI_DEV_GPU_UTIL_RATIO",
+            "values": "0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95"
+          }
+        ],
+        "new": [
+          {
+            "labels": {
+              "instance": "gpu-a"
+            },
+            "metric": "DCGM_FI_DEV_GPU_UTIL_RATIO",
+            "values": "0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95"
+          }
+        ],
+        "old": [
+          {
+            "labels": {
+              "instance": "gpu-a"
+            },
+            "metric": "DCGM_FI_DEV_GPU_UTIL",
+            "values": "95 95 95 95 95 95 95 95 95 95 95"
+          }
+        ]
+      },
+      "threshold": 90,
+      "value_expr": "DCGM_FI_DEV_GPU_UTIL{instance=~\"gpu-.*\"} offset 5m"
+    },
+    {
+      "description": "sum without aggregation over unit conversion",
+      "expected_alerts": {
+        "mixed": [
+          {
+            "severity": "warning"
+          }
+        ],
+        "new": [
+          {
+            "severity": "warning"
+          }
+        ],
+        "old": [
+          {
+            "severity": "warning"
+          }
+        ]
+      },
+      "id": "h16",
+      "operator": ">",
+      "series": {
+        "mixed": [
+          {
+            "labels": {
+              "instance": "gpu-old"
+            },
+            "metric": "DCGM_FI_DEV_GPU_UTIL",
+            "values": "95 95 95 95 95 95 95 95 95 95 95"
+          },
+          {
+            "labels": {
+              "instance": "gpu-new"
+            },
+            "metric": "DCGM_FI_DEV_GPU_UTIL_RATIO",
+            "values": "0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95"
+          }
+        ],
+        "new": [
+          {
+            "labels": {
+              "instance": "gpu-a"
+            },
+            "metric": "DCGM_FI_DEV_GPU_UTIL_RATIO",
+            "values": "0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95"
+          }
+        ],
+        "old": [
+          {
+            "labels": {
+              "instance": "gpu-a"
+            },
+            "metric": "DCGM_FI_DEV_GPU_UTIL",
+            "values": "95 95 95 95 95 95 95 95 95 95 95"
+          }
+        ]
+      },
+      "threshold": 90,
+      "value_expr": "sum without (instance) (DCGM_FI_DEV_GPU_UTIL)"
+    },
+    {
+      "description": "Two unit conversions in one arithmetic expression",
+      "expected_alerts": {
+        "mixed": [
+          {
+            "instance": "gpu-old",
+            "severity": "warning"
+          },
+          {
+            "instance": "gpu-new",
+            "severity": "warning"
+          }
+        ],
+        "new": [
+          {
+            "instance": "gpu-a",
+            "severity": "warning"
+          }
+        ],
+        "old": [
+          {
+            "instance": "gpu-a",
+            "severity": "warning"
+          }
+        ]
+      },
+      "id": "h17",
+      "operator": ">",
+      "series": {
+        "mixed": [
+          {
+            "labels": {
+              "instance": "gpu-old"
+            },
+            "metric": "DCGM_FI_DEV_GPU_UTIL",
+            "values": "80 80 80 80 80 80 80 80 80 80 80"
+          },
+          {
+            "labels": {
+              "instance": "gpu-old"
+            },
+            "metric": "DCGM_FI_DEV_MEM_COPY_UTIL",
+            "values": "80 80 80 80 80 80 80 80 80 80 80"
+          },
+          {
+            "labels": {
+              "instance": "gpu-new"
+            },
+            "metric": "DCGM_FI_DEV_GPU_UTIL_RATIO",
+            "values": "0.8 0.8 0.8 0.8 0.8 0.8 0.8 0.8 0.8 0.8 0.8"
+          },
+          {
+            "labels": {
+              "instance": "gpu-new"
+            },
+            "metric": "DCGM_FI_DEV_MEMORY_UTIL_RATIO",
+            "values": "0.8 0.8 0.8 0.8 0.8 0.8 0.8 0.8 0.8 0.8 0.8"
+          }
+        ],
+        "new": [
+          {
+            "labels": {
+              "instance": "gpu-a"
+            },
+            "metric": "DCGM_FI_DEV_GPU_UTIL_RATIO",
+            "values": "0.8 0.8 0.8 0.8 0.8 0.8 0.8 0.8 0.8 0.8 0.8"
+          },
+          {
+            "labels": {
+              "instance": "gpu-a"
+            },
+            "metric": "DCGM_FI_DEV_MEMORY_UTIL_RATIO",
+            "values": "0.8 0.8 0.8 0.8 0.8 0.8 0.8 0.8 0.8 0.8 0.8"
+          }
+        ],
+        "old": [
+          {
+            "labels": {
+              "instance": "gpu-a"
+            },
+            "metric": "DCGM_FI_DEV_GPU_UTIL",
+            "values": "80 80 80 80 80 80 80 80 80 80 80"
+          },
+          {
+            "labels": {
+              "instance": "gpu-a"
+            },
+            "metric": "DCGM_FI_DEV_MEM_COPY_UTIL",
+            "values": "80 80 80 80 80 80 80 80 80 80 80"
+          }
+        ]
+      },
+      "threshold": 150,
+      "value_expr": "DCGM_FI_DEV_GPU_UTIL + DCGM_FI_DEV_MEM_COPY_UTIL"
+    },
+    {
+      "description": "Scalar on left of converted selector",
+      "expected_alerts": {
+        "mixed": [
+          {
+            "instance": "gpu-old",
+            "severity": "warning"
+          },
+          {
+            "instance": "gpu-new",
+            "severity": "warning"
+          }
+        ],
+        "new": [
+          {
+            "instance": "gpu-a",
+            "severity": "warning"
+          }
+        ],
+        "old": [
+          {
+            "instance": "gpu-a",
+            "severity": "warning"
+          }
+        ]
+      },
+      "id": "h18",
+      "operator": ">",
+      "series": {
+        "mixed": [
+          {
+            "labels": {
+              "instance": "gpu-old"
+            },
+            "metric": "DCGM_FI_DEV_GPU_UTIL",
+            "values": "80 80 80 80 80 80 80 80 80 80 80"
+          },
+          {
+            "labels": {
+              "instance": "gpu-new"
+            },
+            "metric": "DCGM_FI_DEV_GPU_UTIL_RATIO",
+            "values": "0.8 0.8 0.8 0.8 0.8 0.8 0.8 0.8 0.8 0.8 0.8"
+          }
+        ],
+        "new": [
+          {
+            "labels": {
+              "instance": "gpu-a"
+            },
+            "metric": "DCGM_FI_DEV_GPU_UTIL_RATIO",
+            "values": "0.8 0.8 0.8 0.8 0.8 0.8 0.8 0.8 0.8 0.8 0.8"
+          }
+        ],
+        "old": [
+          {
+            "labels": {
+              "instance": "gpu-a"
+            },
+            "metric": "DCGM_FI_DEV_GPU_UTIL",
+            "values": "80 80 80 80 80 80 80 80 80 80 80"
+          }
+        ]
+      },
+      "threshold": 150,
+      "value_expr": "2 * DCGM_FI_DEV_GPU_UTIL{instance=~\"gpu-.*\"}"
+    },
+    {
+      "description": "SGLang prefix alias with less-than comparison",
+      "expected_alerts": {
+        "mixed": [
+          {
+            "model_name": "m",
+            "pod": "old",
+            "severity": "warning"
+          },
+          {
+            "model_name": "m",
+            "pod": "new",
+            "severity": "warning"
+          }
+        ],
+        "new": [
+          {
+            "model_name": "m",
+            "severity": "warning"
+          }
+        ],
+        "old": [
+          {
+            "model_name": "m",
+            "severity": "warning"
+          }
+        ]
+      },
+      "id": "h19",
+      "operator": "<",
+      "series": {
+        "mixed": [
+          {
+            "labels": {
+              "model_name": "m",
+              "pod": "old"
+            },
+            "metric": "sglang_cache_hit_rate",
+            "values": "0.2 0.2 0.2 0.2 0.2 0.2 0.2 0.2 0.2 0.2 0.2"
+          },
+          {
+            "labels": {
+              "model_name": "m",
+              "pod": "new"
+            },
+            "metric": "sglang:cache_hit_rate",
+            "values": "0.2 0.2 0.2 0.2 0.2 0.2 0.2 0.2 0.2 0.2 0.2"
+          }
+        ],
+        "new": [
+          {
+            "labels": {
+              "model_name": "m"
+            },
+            "metric": "sglang:cache_hit_rate",
+            "values": "0.2 0.2 0.2 0.2 0.2 0.2 0.2 0.2 0.2 0.2 0.2"
+          }
+        ],
+        "old": [
+          {
+            "labels": {
+              "model_name": "m"
+            },
+            "metric": "sglang_cache_hit_rate",
+            "values": "0.2 0.2 0.2 0.2 0.2 0.2 0.2 0.2 0.2 0.2 0.2"
+          }
+        ]
+      },
+      "threshold": 0.5,
+      "value_expr": "sglang_cache_hit_rate{model_name=\"m\"}"
+    },
+    {
+      "description": "Grouping label rename on already-renamed metric (mixed unsupported)",
+      "expected_alerts": {
+        "mixed": [],
+        "new": [
+          {
+            "DCGM_FI_SYSTEM_DRIVER_VERSION": "550.54",
+            "severity": "warning"
+          }
+        ],
+        "old": [
+          {
+            "DCGM_FI_DRIVER_VERSION": "550.54",
+            "severity": "warning"
+          }
+        ]
+      },
+      "id": "h20",
+      "operator": ">",
+      "series": {
+        "mixed": [],
+        "new": [
+          {
+            "labels": {
+              "DCGM_FI_SYSTEM_DRIVER_VERSION": "550.54"
+            },
+            "metric": "DCGM_FI_DEV_GPU_TEMP_CELSIUS",
+            "values": "60 60 60 60 60 60 60 60 60 60 60"
+          }
+        ],
+        "old": [
+          {
+            "labels": {
+              "DCGM_FI_DRIVER_VERSION": "550.54"
+            },
+            "metric": "DCGM_FI_DEV_GPU_TEMP_CELSIUS",
+            "values": "60 60 60 60 60 60 60 60 60 60 60"
+          }
+        ]
+      },
+      "threshold": 50,
+      "value_expr": "avg by (DCGM_FI_DRIVER_VERSION) (DCGM_FI_DEV_GPU_TEMP_CELSIUS)"
+    }
+  ],
+  "holdout_count": 20,
+  "schema_version": 1
+}

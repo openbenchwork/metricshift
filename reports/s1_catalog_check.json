@@ -1,0 +1,76 @@
+{
+  "dcgm-exporter": {
+    "csv_checks": [
+      {
+        "active_sets_exact": true,
+        "catalog_names": 86,
+        "csv_names": 86,
+        "fields_exact": true,
+        "locked_sha256": "ddf9d12eb7c004a24241a84221843ce178c5ca075ffdf711e2d46046e7000006",
+        "names_exact": true,
+        "passed": true,
+        "release": "4.8.4",
+        "source_sha256": "ddf9d12eb7c004a24241a84221843ce178c5ca075ffdf711e2d46046e7000006"
+      },
+      {
+        "active_sets_exact": true,
+        "catalog_names": 136,
+        "csv_names": 136,
+        "fields_exact": true,
+        "locked_sha256": "04a691a8cc2407a6ce3bf84c7e207a856b84627a1f21277e7a94aff6f0431d32",
+        "names_exact": true,
+        "passed": true,
+        "release": "4.9.0",
+        "source_sha256": "04a691a8cc2407a6ce3bf84c7e207a856b84627a1f21277e7a94aff6f0431d32"
+      },
+      {
+        "active_sets_exact": true,
+        "catalog_names": 136,
+        "csv_names": 136,
+        "fields_exact": true,
+        "locked_sha256": "ca83c84761aa97eca544fe4b19fbe553d19b88912bc407aef7fe106940a5c8fd",
+        "names_exact": true,
+        "passed": true,
+        "release": "4.10.0",
+        "source_sha256": "ca83c84761aa97eca544fe4b19fbe553d19b88912bc407aef7fe106940a5c8fd"
+      }
+    ],
+    "csv_exact_match": true,
+    "release_count": 3,
+    "releases": [
+      "4.8.4",
+      "4.9.0",
+      "4.10.0"
+    ],
+    "threshold": 3
+  },
+  "passed": true,
+  "sglang": {
+    "release_count": 6,
+    "releases": [
+      "v0.5.13",
+      "v0.5.15.post1",
+      "v0.5.20",
+      "v0.5.23",
+      "v1.0.0",
+      "v1.0.1"
+    ],
+    "threshold": 4
+  },
+  "vllm": {
+    "release_count": 10,
+    "releases": [
+      "v0.9.2",
+      "v0.10.0",
+      "v0.10.1.1",
+      "v0.11.0",
+      "v0.12.0",
+      "v0.26.0",
+      "v0.27.0",
+      "v0.29.0",
+      "v0.32.0",
+      "v0.36.0"
+    ],
+    "threshold": 8
+  }
+}

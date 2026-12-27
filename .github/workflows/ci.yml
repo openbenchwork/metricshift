@@ -1,0 +1,55 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  offline:
+    name: offline unit + package + gate check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.32"
+          enable-cache: true
+      - name: Sync locked environment
+        run: uv sync --locked
+      - name: Lint
+        run: uv run ruff check .
+      - name: Offline tests
+        run: uv run pytest -m "not live" -q
+      - name: Build wheel and sdist
+        run: uv build
+      - name: Recompute gate from checked-in evidence
+        run: |
+          uv run python experiments/check_gate.py > /dev/null
+          git diff --exit-code -- reports/gate.json
+
+  live:
+    name: live pinned promtool + fresh evidence
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.32"
+          enable-cache: true
+      - name: Sync locked environment
+        run: uv sync --locked
+      - name: Fetch pinned sources + promtool and rebuild all reports
+        run: uv run python experiments/run_all.py
+      - name: Verify checked-in evidence freshness
+        run: git diff --exit-code -- reports src/metricshift/data/catalog.json
+      - name: All tests including live promtool tests
+        run: uv run pytest -q
+      - name: Lint and build
+        run: |
+          uv run ruff check .
+          uv build

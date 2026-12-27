@@ -1,0 +1,47 @@
+[
+  {
+    "case": "c001",
+    "passed": true,
+    "scenario": "old"
+  },
+  {
+    "case": "c001",
+    "passed": true,
+    "scenario": "new"
+  },
+  {
+    "case": "c001",
+    "passed": true,
+    "scenario": "mixed"
+  },
+  {
+    "case": "c098",
+    "passed": true,
+    "scenario": "old"
+  },
+  {
+    "case": "c098",
+    "passed": true,
+    "scenario": "new"
+  },
+  {
+    "case": "c098",
+    "passed": true,
+    "scenario": "mixed"
+  },
+  {
+    "case": "c195",
+    "passed": true,
+    "scenario": "old"
+  },
+  {
+    "case": "c195",
+    "passed": true,
+    "scenario": "new"
+  },
+  {
+    "case": "c195",
+    "passed": true,
+    "scenario": "mixed"
+  }
+]

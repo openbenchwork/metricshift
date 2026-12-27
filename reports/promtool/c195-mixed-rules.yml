@@ -1,0 +1,15 @@
+groups:
+- name: ms_c195
+  rules:
+  - alert: MS_c195
+    expr: max((DCGM_FI_DEV_GPU_TEMP{instance=~"gpu-.*", DCGM_FI_DRIVER_VERSION="550.54"}
+      or DCGM_FI_DEV_GPU_TEMP_CELSIUS{instance=~"gpu-.*", DCGM_FI_SYSTEM_DRIVER_VERSION="550.54"}))
+      by (instance) > 50
+    labels:
+      severity: warning
+    annotations:
+      summary: metricshift case c195
+  - record: ms_c195_sum
+    expr: sum(max((DCGM_FI_DEV_GPU_TEMP{instance=~"gpu-.*", DCGM_FI_DRIVER_VERSION="550.54"}
+      or DCGM_FI_DEV_GPU_TEMP_CELSIUS{instance=~"gpu-.*", DCGM_FI_SYSTEM_DRIVER_VERSION="550.54"}))
+      by (instance))

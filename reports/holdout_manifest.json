@@ -1,0 +1,6 @@
+{
+  "file": "experiments/holdout.json",
+  "holdout_count": 20,
+  "holdout_sha256": "638c8e4b15b2a34e2096dfbca9a682c17ad5d46236d0f60744d0750e67819007",
+  "registered_before_scored_run": true
+}

@@ -1,0 +1,435 @@
+{
+  "failures": [
+    {
+      "commit": "c08065d5fa44d4ac8c42733e17561b15bd59c06f",
+      "evidence": {
+        "affected_queries": 66,
+        "dashboards": [
+          {
+            "affected_queries": 5,
+            "file": "compute-overview-dashboard.json",
+            "old_metric_names": [
+              "DCGM_FI_DEV_GPU_TEMP",
+              "DCGM_FI_DEV_GPU_UTIL",
+              "DCGM_FI_DEV_POWER_USAGE"
+            ],
+            "old_names_missing_in_4_9_0": [
+              "DCGM_FI_DEV_GPU_TEMP",
+              "DCGM_FI_DEV_GPU_UTIL",
+              "DCGM_FI_DEV_POWER_USAGE"
+            ],
+            "queries": 8
+          },
+          {
+            "affected_queries": 16,
+            "file": "dcgm-cluster-dashboard.json",
+            "old_metric_names": [
+              "DCGM_FI_DEV_CORRECTABLE_REMAPPED_ROWS",
+              "DCGM_FI_DEV_FB_FREE",
+              "DCGM_FI_DEV_FB_USED",
+              "DCGM_FI_DEV_GPU_TEMP",
+              "DCGM_FI_DEV_GPU_UTIL",
+              "DCGM_FI_DEV_POWER_USAGE",
+              "DCGM_FI_DEV_ROW_REMAP_FAILURE",
+              "DCGM_FI_DEV_SM_CLOCK",
+              "DCGM_FI_DEV_TOTAL_ENERGY_CONSUMPTION",
+              "DCGM_FI_DEV_UNCORRECTABLE_REMAPPED_ROWS",
+              "DCGM_FI_PROF_PIPE_TENSOR_ACTIVE"
+            ],
+            "old_names_missing_in_4_9_0": [
+              "DCGM_FI_DEV_CORRECTABLE_REMAPPED_ROWS",
+              "DCGM_FI_DEV_FB_FREE",
+              "DCGM_FI_DEV_FB_USED",
+              "DCGM_FI_DEV_GPU_TEMP",
+              "DCGM_FI_DEV_GPU_UTIL",
+              "DCGM_FI_DEV_POWER_USAGE",
+              "DCGM_FI_DEV_ROW_REMAP_FAILURE",
+              "DCGM_FI_DEV_SM_CLOCK",
+              "DCGM_FI_DEV_TOTAL_ENERGY_CONSUMPTION",
+              "DCGM_FI_DEV_UNCORRECTABLE_REMAPPED_ROWS",
+              "DCGM_FI_PROF_PIPE_TENSOR_ACTIVE"
+            ],
+            "queries": 43
+          },
+          {
+            "affected_queries": 41,
+            "file": "dcgm-cluster-filter-dashboard.json",
+            "old_metric_names": [
+              "DCGM_FI_DEV_CORRECTABLE_REMAPPED_ROWS",
+              "DCGM_FI_DEV_FB_USED",
+              "DCGM_FI_DEV_GPU_TEMP",
+              "DCGM_FI_DEV_GPU_UTIL",
+              "DCGM_FI_DEV_POWER_USAGE",
+              "DCGM_FI_DEV_ROW_REMAP_FAILURE",
+              "DCGM_FI_DEV_UNCORRECTABLE_REMAPPED_ROWS",
+              "DCGM_FI_DEV_XID_ERRORS"
+            ],
+            "old_names_missing_in_4_9_0": [
+              "DCGM_FI_DEV_CORRECTABLE_REMAPPED_ROWS",
+              "DCGM_FI_DEV_FB_USED",
+              "DCGM_FI_DEV_GPU_TEMP",
+              "DCGM_FI_DEV_GPU_UTIL",
+              "DCGM_FI_DEV_POWER_USAGE",
+              "DCGM_FI_DEV_ROW_REMAP_FAILURE",
+              "DCGM_FI_DEV_UNCORRECTABLE_REMAPPED_ROWS",
+              "DCGM_FI_DEV_XID_ERRORS"
+            ],
+            "queries": 61
+          },
+          {
+            "affected_queries": 4,
+            "file": "vllm-serving-dashboard.json",
+            "old_metric_names": [
+              "DCGM_FI_DEV_FB_FREE",
+              "DCGM_FI_DEV_FB_USED",
+              "DCGM_FI_DEV_GPU_TEMP",
+              "DCGM_FI_DEV_GPU_UTIL",
+              "DCGM_FI_DEV_POWER_USAGE"
+            ],
+            "old_names_missing_in_4_9_0": [
+              "DCGM_FI_DEV_FB_FREE",
+              "DCGM_FI_DEV_FB_USED",
+              "DCGM_FI_DEV_GPU_TEMP",
+              "DCGM_FI_DEV_GPU_UTIL",
+              "DCGM_FI_DEV_POWER_USAGE"
+            ],
+            "queries": 46
+          }
+        ],
+        "official_rename_count": 22,
+        "old_metric_names": [
+          "DCGM_FI_DEV_CORRECTABLE_REMAPPED_ROWS",
+          "DCGM_FI_DEV_FB_FREE",
+          "DCGM_FI_DEV_FB_USED",
+          "DCGM_FI_DEV_GPU_TEMP",
+          "DCGM_FI_DEV_GPU_UTIL",
+          "DCGM_FI_DEV_POWER_USAGE",
+          "DCGM_FI_DEV_ROW_REMAP_FAILURE",
+          "DCGM_FI_DEV_SM_CLOCK",
+          "DCGM_FI_DEV_TOTAL_ENERGY_CONSUMPTION",
+          "DCGM_FI_DEV_UNCORRECTABLE_REMAPPED_ROWS",
+          "DCGM_FI_DEV_XID_ERRORS",
+          "DCGM_FI_PROF_PIPE_TENSOR_ACTIVE"
+        ],
+        "old_names_missing_in_4_9_0": [
+          "DCGM_FI_DEV_CORRECTABLE_REMAPPED_ROWS",
+          "DCGM_FI_DEV_FB_FREE",
+          "DCGM_FI_DEV_FB_USED",
+          "DCGM_FI_DEV_GPU_TEMP",
+          "DCGM_FI_DEV_GPU_UTIL",
+          "DCGM_FI_DEV_POWER_USAGE",
+          "DCGM_FI_DEV_ROW_REMAP_FAILURE",
+          "DCGM_FI_DEV_SM_CLOCK",
+          "DCGM_FI_DEV_TOTAL_ENERGY_CONSUMPTION",
+          "DCGM_FI_DEV_UNCORRECTABLE_REMAPPED_ROWS",
+          "DCGM_FI_DEV_XID_ERRORS",
+          "DCGM_FI_PROF_PIPE_TENSOR_ACTIVE"
+        ],
+        "total_queries": 158
+      },
+      "id": "skypilot-11627",
+      "notes": "Static reproduction at the pinned PR base commit: dashboard queries reference names removed by dcgm-exporter 4.9.0 (unit changes make an alert-only rename insufficient too).",
+      "pinned_files": [
+        {
+          "commit": "c08065d5fa44d4ac8c42733e17561b15bd59c06f",
+          "path": "charts/skypilot/manifests/compute-overview-dashboard.json",
+          "ref": "PR 11627 base",
+          "repo": "skypilot-org/skypilot",
+          "sha256": "e05348838dd5504cc4374639b0193be57a9463767a6c090933928106f0959502",
+          "url": "https://raw.githubusercontent.com/skypilot-org/skypilot/c08065d5fa44d4ac8c42733e17561b15bd59c06f/charts/skypilot/manifests/compute-overview-dashboard.json"
+        },
+        {
+          "commit": "c08065d5fa44d4ac8c42733e17561b15bd59c06f",
+          "path": "charts/skypilot/manifests/dcgm-cluster-dashboard.json",
+          "ref": "PR 11627 base",
+          "repo": "skypilot-org/skypilot",
+          "sha256": "59397d7c35f7d532867da757443e276e5677c9e9f3956c13cad8adaa8e834aa4",
+          "url": "https://raw.githubusercontent.com/skypilot-org/skypilot/c08065d5fa44d4ac8c42733e17561b15bd59c06f/charts/skypilot/manifests/dcgm-cluster-dashboard.json"
+        },
+        {
+          "commit": "c08065d5fa44d4ac8c42733e17561b15bd59c06f",
+          "path": "charts/skypilot/manifests/dcgm-cluster-filter-dashboard.json",
+          "ref": "PR 11627 base",
+          "repo": "skypilot-org/skypilot",
+          "sha256": "3c571222e771306e106c1c7808aaa502eba087449e0dc6a94b3f50cd1ee3baec",
+          "url": "https://raw.githubusercontent.com/skypilot-org/skypilot/c08065d5fa44d4ac8c42733e17561b15bd59c06f/charts/skypilot/manifests/dcgm-cluster-filter-dashboard.json"
+        },
+        {
+          "commit": "c08065d5fa44d4ac8c42733e17561b15bd59c06f",
+          "path": "charts/skypilot/manifests/vllm-serving-dashboard.json",
+          "ref": "PR 11627 base",
+          "repo": "skypilot-org/skypilot",
+          "sha256": "1f4b9973398d2017680eb4c51114eb4e0fcf2a527e113c7fad4270c80189637c",
+          "url": "https://raw.githubusercontent.com/skypilot-org/skypilot/c08065d5fa44d4ac8c42733e17561b15bd59c06f/charts/skypilot/manifests/vllm-serving-dashboard.json"
+        }
+      ],
+      "pr": "https://github.com/skypilot-org/skypilot/pull/11627",
+      "repo": "skypilot-org/skypilot",
+      "reproduced": true,
+      "target": {
+        "product": "dcgm-exporter",
+        "release": "4.9.0"
+      },
+      "title": "SkyPilot GPU dashboards use dcgm-exporter pre-4.9.0 metric names"
+    },
+    {
+      "commit": "5831249eb7f2e28eb421c98c7b7e9caecbcd0a3a",
+      "evidence": {
+        "engine_metrics_fallback_names_present": false,
+        "fetch_uses_single_mapping": true,
+        "mapped_name_in_v0_12_0": false,
+        "registry_key": "GPUCacheUsagePerc",
+        "replacement_in_v0_12_0": true,
+        "replacement_name": "vllm:kv_cache_usage_perc",
+        "vllm_mapping": "vllm:gpu_cache_usage_perc"
+      },
+      "id": "aibrix-3730",
+      "notes": "FetchTypedMetric looks up only EngineMetricsNameMapping; with vLLM >=0.12 the mapped series is absent and no fallback exists at this commit.",
+      "pinned_files": [
+        {
+          "commit": "5831249eb7f2e28eb421c98c7b7e9caecbcd0a3a",
+          "path": "pkg/metrics/metrics.go",
+          "ref": "PR 3730 base",
+          "repo": "vllm-project/aibrix",
+          "sha256": "529d85731b505e6d0faf6203bbf11cdcad526d74039c6530d29b8debbf9a9924",
+          "url": "https://raw.githubusercontent.com/vllm-project/aibrix/5831249eb7f2e28eb421c98c7b7e9caecbcd0a3a/pkg/metrics/metrics.go"
+        },
+        {
+          "commit": "5831249eb7f2e28eb421c98c7b7e9caecbcd0a3a",
+          "path": "pkg/metrics/engine_fetcher.go",
+          "ref": "PR 3730 base",
+          "repo": "vllm-project/aibrix",
+          "sha256": "3ad71161d641bc6c16ad8753ecd859b9705840c4f7b401ae30e1f3526d209f78",
+          "url": "https://raw.githubusercontent.com/vllm-project/aibrix/5831249eb7f2e28eb421c98c7b7e9caecbcd0a3a/pkg/metrics/engine_fetcher.go"
+        },
+        {
+          "commit": "5831249eb7f2e28eb421c98c7b7e9caecbcd0a3a",
+          "path": "pkg/metrics/types.go",
+          "ref": "PR 3730 base",
+          "repo": "vllm-project/aibrix",
+          "sha256": "c71f23c0101638f6046a6fe8f60bcddee2484c6c503641b3712851226685da25",
+          "url": "https://raw.githubusercontent.com/vllm-project/aibrix/5831249eb7f2e28eb421c98c7b7e9caecbcd0a3a/pkg/metrics/types.go"
+        }
+      ],
+      "pr": "https://github.com/vllm-project/aibrix/pull/3730",
+      "repo": "vllm-project/aibrix",
+      "reproduced": true,
+      "target": {
+        "product": "vllm",
+        "release": "v0.12.0"
+      },
+      "title": "AIBrix autoscaler maps gpu_cache_usage_perc only to the removed vllm:gpu_cache_usage_perc name"
+    },
+    {
+      "commit": "a67a53c9d80915e428ac62c3dbab3e4b38961b00",
+      "evidence": {
+        "new_name_in_target": true,
+        "old_name_in_target": false,
+        "pinned_vllm_omni_version": "v0.26.0",
+        "queries_with_old_name": 2,
+        "standalone_old_queries": 1,
+        "standalone_old_query_samples": [
+          "sum(vllm:gpu_cache_usage_perc{namespace='${NAMESPACE}', pod=~'${MODEL_NAME}-predictor-.*'}) by (stage)"
+        ]
+      },
+      "id": "odh-1024",
+      "notes": "One dashboard panel query uses only the removed gauge; a later query already includes a new-or-old fallback, but the standalone panel remains empty.",
+      "pinned_files": [
+        {
+          "commit": "a67a53c9d80915e428ac62c3dbab3e4b38961b00",
+          "path": "internal/controller/constants/runtime-metrics.go",
+          "ref": "PR 1024 base",
+          "repo": "opendatahub-io/odh-model-controller",
+          "sha256": "317b620631bac63e5a1ebe0e30bd608e6dea775c999ab38f63c6dc513d660ed9",
+          "url": "https://raw.githubusercontent.com/opendatahub-io/odh-model-controller/a67a53c9d80915e428ac62c3dbab3e4b38961b00/internal/controller/constants/runtime-metrics.go"
+        },
+        {
+          "commit": "a67a53c9d80915e428ac62c3dbab3e4b38961b00",
+          "path": "config/base/params.env",
+          "ref": "PR 1024 base",
+          "repo": "opendatahub-io/odh-model-controller",
+          "sha256": "44f75655c419905b88562ed9158b36be872700da09329d19c92550688d0cdce4",
+          "url": "https://raw.githubusercontent.com/opendatahub-io/odh-model-controller/a67a53c9d80915e428ac62c3dbab3e4b38961b00/config/base/params.env"
+        }
+      ],
+      "pr": "https://github.com/opendatahub-io/odh-model-controller/pull/1024",
+      "repo": "opendatahub-io/odh-model-controller",
+      "reproduced": true,
+      "target": {
+        "product": "vllm",
+        "release": "v0.26.0"
+      },
+      "title": "ODH vLLM-Omni dashboard panel queries only vllm:gpu_cache_usage_perc"
+    },
+    {
+      "commit": "8128c754d6f902fe21d22a221607abbea0bb4cff",
+      "evidence": {
+        "affected_queries": 16,
+        "colon_counterparts_in_catalog": {
+          "sglang_cache_hit_rate": "sglang:cache_hit_rate",
+          "sglang_generation_tokens_total": "sglang:generation_tokens_total",
+          "sglang_inter_token_latency_seconds_bucket": "sglang:inter_token_latency_seconds_bucket",
+          "sglang_inter_token_latency_seconds_count": "sglang:inter_token_latency_seconds_count",
+          "sglang_inter_token_latency_seconds_sum": "sglang:inter_token_latency_seconds_sum",
+          "sglang_num_queue_reqs": "sglang:num_queue_reqs",
+          "sglang_num_running_reqs": "sglang:num_running_reqs",
+          "sglang_prompt_tokens_total": "sglang:prompt_tokens_total",
+          "sglang_time_to_first_token_seconds_bucket": "sglang:time_to_first_token_seconds_bucket",
+          "sglang_time_to_first_token_seconds_count": "sglang:time_to_first_token_seconds_count",
+          "sglang_time_to_first_token_seconds_sum": "sglang:time_to_first_token_seconds_sum",
+          "sglang_token_usage": "sglang:token_usage"
+        },
+        "queries_total": 16,
+        "underscore_metric_names": [
+          "sglang_cache_hit_rate",
+          "sglang_generation_tokens_total",
+          "sglang_inter_token_latency_seconds_bucket",
+          "sglang_inter_token_latency_seconds_count",
+          "sglang_inter_token_latency_seconds_sum",
+          "sglang_num_queue_reqs",
+          "sglang_num_running_reqs",
+          "sglang_prompt_tokens_total",
+          "sglang_time_to_first_token_seconds_bucket",
+          "sglang_time_to_first_token_seconds_count",
+          "sglang_time_to_first_token_seconds_sum",
+          "sglang_token_usage"
+        ],
+        "underscore_names_in_sglang_catalog": [],
+        "unresolved": []
+      },
+      "id": "llmd-2779",
+      "notes": "Every panel query uses sglang_* names; SGLang's collector declares every metric with the sglang:* prefix.",
+      "pinned_files": [
+        {
+          "commit": "8128c754d6f902fe21d22a221607abbea0bb4cff",
+          "path": "guides/recipes/observability/grafana/dashboards/llm-d-sglang-overview.json",
+          "ref": "PR 2779 base",
+          "repo": "llm-d/llm-d",
+          "sha256": "f468eb98c602b0a93fd3f03063183487ebbb6b2ab4f69b84fee4070331abef75",
+          "url": "https://raw.githubusercontent.com/llm-d/llm-d/8128c754d6f902fe21d22a221607abbea0bb4cff/guides/recipes/observability/grafana/dashboards/llm-d-sglang-overview.json"
+        }
+      ],
+      "pr": "https://github.com/llm-d/llm-d/pull/2779",
+      "repo": "llm-d/llm-d",
+      "reproduced": true,
+      "target": {
+        "product": "sglang",
+        "release": "v0.5.20"
+      },
+      "title": "llm-d SGLang dashboard uses sglang_ names instead of the engine's sglang: names"
+    },
+    {
+      "commit": "a180aad0499f846cc047031b1f6ebd04e4ee16ec",
+      "evidence": {
+        "new_name_in_target": true,
+        "old_name_in_target": false,
+        "old_name_occurrences": 3,
+        "pinned_vllm_openai_version": "v0.32.0"
+      },
+      "id": "llmd-benchmark-2185",
+      "notes": "Three diagnostic queries target a gauge absent from the pinned default vLLM image; an empty Prometheus result reads as 'no series'.",
+      "pinned_files": [
+        {
+          "commit": "a180aad0499f846cc047031b1f6ebd04e4ee16ec",
+          "path": "llmdbenchmark/run/steps/step_09a_capture_cluster_state.py",
+          "ref": "PR 2185 base",
+          "repo": "llm-d/llm-d-benchmark",
+          "sha256": "4966a733c9624b6ab6ed3c1affaeae5cfd1041ec1534888455863d044016263c",
+          "url": "https://raw.githubusercontent.com/llm-d/llm-d-benchmark/a180aad0499f846cc047031b1f6ebd04e4ee16ec/llmdbenchmark/run/steps/step_09a_capture_cluster_state.py"
+        },
+        {
+          "commit": "a180aad0499f846cc047031b1f6ebd04e4ee16ec",
+          "path": "config/templates/values/defaults.yaml",
+          "ref": "PR 2185 base",
+          "repo": "llm-d/llm-d-benchmark",
+          "sha256": "f0d7f54b175fabc37c9c821dab2fed27eb7097e0879a64d778c801d9d9f7403d",
+          "url": "https://raw.githubusercontent.com/llm-d/llm-d-benchmark/a180aad0499f846cc047031b1f6ebd04e4ee16ec/config/templates/values/defaults.yaml"
+        }
+      ],
+      "pr": "https://github.com/llm-d/llm-d-benchmark/pull/2185",
+      "repo": "llm-d/llm-d-benchmark",
+      "reproduced": true,
+      "target": {
+        "product": "vllm",
+        "release": "v0.32.0"
+      },
+      "title": "llm-d-benchmark cluster-state diagnostics query the removed vllm:gpu_cache_usage_perc gauge"
+    },
+    {
+      "commit": "73ac0ba8157b238daed4c7a122d1c91d544b98b9",
+      "evidence": {
+        "affected_constants": [
+          "KEY_KV_CACHE",
+          "KEY_TPOT_COUNT",
+          "KEY_TPOT_SUM"
+        ],
+        "constants": {
+          "KEY_GEN_TOKENS": "vllm:generation_tokens_total",
+          "KEY_KV_CACHE": "vllm:gpu_cache_usage_perc",
+          "KEY_RUNNING": "vllm:num_requests_running",
+          "KEY_TPOT_COUNT": "vllm:time_per_output_token_seconds_count",
+          "KEY_TPOT_SUM": "vllm:time_per_output_token_seconds_sum",
+          "KEY_TTFT_COUNT": "vllm:time_to_first_token_seconds_count",
+          "KEY_TTFT_SUM": "vllm:time_to_first_token_seconds_sum",
+          "KEY_WAITING": "vllm:num_requests_waiting"
+        },
+        "removed_base_names": [
+          "vllm:gpu_cache_usage_perc",
+          "vllm:time_per_output_token_seconds"
+        ],
+        "replacements": {
+          "vllm:gpu_cache_usage_perc": "vllm:kv_cache_usage_perc",
+          "vllm:time_per_output_token_seconds": "vllm:inter_token_latency_seconds"
+        },
+        "target_checks": [
+          {
+            "old_names_absent": true,
+            "release": "v0.26.0",
+            "replacements_present": true
+          },
+          {
+            "old_names_absent": true,
+            "release": "v0.27.0",
+            "replacements_present": true
+          },
+          {
+            "old_names_absent": true,
+            "release": "v0.29.0",
+            "replacements_present": true
+          }
+        ]
+      },
+      "id": "rocm-cli-77",
+      "issue": "https://github.com/mikeroySoft/rocm-cli/issues/77",
+      "notes": "Constants for KV-cache usage and TPOT sum/count reference removed vLLM gauges/histograms in all three installed versions.",
+      "pinned_files": [
+        {
+          "commit": "73ac0ba8157b238daed4c7a122d1c91d544b98b9",
+          "path": "crates/rocm-dash-collectors/src/vllm_prom.rs",
+          "ref": "PR 87 base (closes issue 77)",
+          "repo": "mikeroySoft/rocm-cli",
+          "sha256": "45af6df6196dce39268c158d5f8a2ad100f9b22a6cd937c8a9ff1f4fa173d186",
+          "url": "https://raw.githubusercontent.com/mikeroySoft/rocm-cli/73ac0ba8157b238daed4c7a122d1c91d544b98b9/crates/rocm-dash-collectors/src/vllm_prom.rs"
+        }
+      ],
+      "pr": "https://github.com/mikeroySoft/rocm-cli/pull/87",
+      "repo": "mikeroySoft/rocm-cli",
+      "reproduced": true,
+      "target": {
+        "product": "vllm",
+        "releases": [
+          "v0.26.0",
+          "v0.27.0",
+          "v0.29.0"
+        ]
+      },
+      "title": "rocm-cli scraper constants read vLLM names removed in the versions it installs"
+    }
+  ],
+  "kill_threshold": 4,
+  "passed": true,
+  "reproduced_count": 6,
+  "schema_version": 1,
+  "threshold": 5,
+  "total": 6
+}

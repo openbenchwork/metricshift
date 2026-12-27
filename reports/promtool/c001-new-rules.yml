@@ -1,0 +1,11 @@
+groups:
+- name: ms_c001
+  rules:
+  - alert: MS_c001
+    expr: (DCGM_FI_DEV_SM_CLOCK_HERTZ{instance=~"gpu-.*"} / 1000000) > 1000
+    labels:
+      severity: warning
+    annotations:
+      summary: metricshift case c001
+  - record: ms_c001_sum
+    expr: sum((DCGM_FI_DEV_SM_CLOCK_HERTZ{instance=~"gpu-.*"} / 1000000))

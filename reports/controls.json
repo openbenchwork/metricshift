@@ -1,0 +1,611 @@
+{
+  "controls": [
+    {
+      "false_positive": false,
+      "id": "ctrl001",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "DCGM_FI_DEV_GPU_TEMP_CELSIUS{instance=\"gpu-1\"}",
+      "source_format": "prometheus_rules"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl002",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "avg(DCGM_FI_DEV_BOARD_POWER_WATTS{instance=\"gpu-1\"})",
+      "source_format": "grafana"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl003",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "max(DCGM_FI_DEV_GPU_UTIL_RATIO{instance=\"gpu-1\"}) by (instance)",
+      "source_format": "keda"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl004",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "avg_over_time(DCGM_FI_DEV_FB_USED_BYTES{instance=\"gpu-1\"}[5m])",
+      "source_format": "prometheus_adapter"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl005",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "DCGM_FI_DEV_SM_CLOCK_HERTZ{instance=\"gpu-1\"} > 1000000000",
+      "source_format": "prometheus_rules"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl006",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "DCGM_FI_DEV_XID_ERROR{instance=\"gpu-1\"} > 0",
+      "source_format": "grafana"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl007",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "sum(DCGM_FI_DEV_FB_FREE_BYTES) by (instance) < 1000000",
+      "source_format": "keda"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl008",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "min_over_time(DCGM_FI_DEV_NVLINK_THROUGHPUT_BYTES_PER_SECOND{instance=\"gpu-1\"}[5m])",
+      "source_format": "prometheus_adapter"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl009",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "avg(DCGM_FI_DEV_GPU_TEMP_CELSIUS{instance=\"gpu-1\", DCGM_FI_SYSTEM_DRIVER_VERSION=\"550.54\"})",
+      "source_format": "prometheus_rules"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl010",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "avg by (DCGM_FI_SYSTEM_DRIVER_VERSION) (DCGM_FI_DEV_GPU_TEMP_CELSIUS)",
+      "source_format": "grafana"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl011",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "vllm:kv_cache_usage_perc{model_name=\"m\"} > 0.9",
+      "source_format": "keda"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl012",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "avg(vllm:kv_cache_usage_perc{model_name=\"m\"})",
+      "source_format": "prometheus_adapter"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl013",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "vllm:num_requests_running{model_name=\"m\"}",
+      "source_format": "prometheus_rules"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl014",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "sum(vllm:num_requests_waiting) by (model_name)",
+      "source_format": "grafana"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl015",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "rate(vllm:generation_tokens_total{model_name=\"m\"}[5m])",
+      "source_format": "keda"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl016",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "histogram_quantile(0.95, sum by (le) (rate(vllm:inter_token_latency_seconds_bucket[5m])))",
+      "source_format": "prometheus_adapter"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl017",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "vllm:prefix_cache_queries{model_name=\"m\"} > 10",
+      "source_format": "prometheus_rules"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl018",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "max(vllm:prefix_cache_hits) by (model_name)",
+      "source_format": "grafana"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl019",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "vllm:e2e_request_latency_seconds_count{model_name=\"m\"}",
+      "source_format": "keda"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl020",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "avg(vllm:kv_cache_usage_perc{model_name=\"vllm:gpu_cache_usage_perc\"})",
+      "source_format": "prometheus_adapter"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl021",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "sglang:num_running_reqs{model_name=\"m\"} > 0",
+      "source_format": "prometheus_rules"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl022",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "sglang:num_queue_reqs{model_name=\"m\"} > 5",
+      "source_format": "grafana"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl023",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "avg(sglang:token_usage{model_name=\"m\"})",
+      "source_format": "keda"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl024",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "sglang:cache_hit_rate{model_name=\"m\"} < 0.5",
+      "source_format": "prometheus_adapter"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl025",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "rate(sglang:prompt_tokens_total{model_name=\"m\"}[5m])",
+      "source_format": "prometheus_rules"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl026",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "sum(sglang:generation_tokens_total) by (model_name)",
+      "source_format": "grafana"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl027",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "sglang:gen_throughput{model_name=\"m\"}",
+      "source_format": "keda"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl028",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "histogram_quantile(0.95, sum by (le) (rate(sglang:time_to_first_token_seconds_bucket{model_name=\"m\"}[5m])))",
+      "source_format": "prometheus_adapter"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl029",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "max(sglang:fwd_occupancy{model_name=\"m\"}) by (model_name)",
+      "source_format": "prometheus_rules"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl030",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "min_over_time(sglang:full_token_usage{model_name=\"m\"}[5m])",
+      "source_format": "grafana"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl031",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "DCGM_FI_DEV_GPU_UTIL_RATIO{note=\"DCGM_FI_DEV_GPU_UTIL\"} > 0.9",
+      "source_format": "keda"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl032",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "avg(DCGM_FI_DEV_GPU_TEMP_CELSIUS{note=\"DCGM_FI_DEV_GPU_TEMP\"})",
+      "source_format": "prometheus_adapter"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl033",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "vllm:kv_cache_usage_perc{note=\"vllm:gpu_cache_usage_perc\"} > 0.5",
+      "source_format": "prometheus_rules"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl034",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "sglang:num_queue_reqs{note=\"sglang_num_queue_reqs\"} > 1",
+      "source_format": "grafana"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl035",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "DCGM_FI_DEV_FB_USED_BYTES{note=\"DCGM_FI_DEV_FB_USED\"} > 1000",
+      "source_format": "keda"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl036",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "DCGM_FI_DEV_GPU_UTIL_RATIO{DCGM_FI_SYSTEM_DRIVER_VERSION=\"550.54\"} > 0.9",
+      "source_format": "prometheus_adapter"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl037",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "sum(DCGM_FI_DEV_GPU_UTIL_RATIO) by (gpu)",
+      "source_format": "prometheus_rules"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl038",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "avg(vllm:num_requests_running{model_name=\"m\"}) by (model_name)",
+      "source_format": "grafana"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl039",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "sglang:token_usage{model_name=\"m\"} + 1",
+      "source_format": "keda"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl040",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "clamp_min(DCGM_FI_DEV_GPU_TEMP_CELSIUS{instance=\"gpu-1\"}, 0)",
+      "source_format": "prometheus_adapter"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl041",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "topk(1, DCGM_FI_DEV_GPU_UTIL_RATIO)",
+      "source_format": "prometheus_rules"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl042",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "DCGM_FI_DEV_BOARD_POWER_WATTS offset 5m > 300",
+      "source_format": "grafana"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl043",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "absent(DCGM_FI_DEV_GPU_TEMP_CELSIUS{instance=\"gpu-1\"})",
+      "source_format": "keda"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl044",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "count(DCGM_FI_DEV_GPU_TEMP_CELSIUS) by (gpu)",
+      "source_format": "prometheus_adapter"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl045",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "sum(rate(vllm:generation_tokens_total[5m]))",
+      "source_format": "prometheus_rules"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl046",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "avg_over_time(sglang:token_usage{model_name=\"m\"}[10m])",
+      "source_format": "grafana"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl047",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "DCGM_FI_DEV_GPU_UTIL_RATIO * 100 > 90",
+      "source_format": "keda"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl048",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "vllm:kv_cache_usage_perc unless vllm:num_requests_waiting > 0",
+      "source_format": "prometheus_adapter"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl049",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "sglang:num_running_reqs or sglang:num_queue_reqs",
+      "source_format": "prometheus_rules"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl050",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "DCGM_FI_DEV_FB_FREE_BYTES / 1048576 > 1000",
+      "source_format": "grafana"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl051",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "avg(DCGM_FI_DEV_GPU_TEMP_CELSIUS{instance=\"gpu-1\"}) by (gpu)",
+      "source_format": "keda"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl052",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "sum by (instance) (DCGM_FI_DEV_FB_USED_BYTES)",
+      "source_format": "prometheus_adapter"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl053",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "DCGM_FI_DEV_BOARD_POWER_WATTS{instance=\"gpu-1\"} < 700",
+      "source_format": "prometheus_rules"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl054",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "DCGM_FI_DEV_GPU_UTIL_RATIO offset 5m > 0.5",
+      "source_format": "grafana"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl055",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "vllm:kv_cache_usage_perc{model_name=\"m\"} offset 5m > 0.5",
+      "source_format": "keda"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl056",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "rate(vllm:generation_tokens_total{model_name=\"m\"}[10m]) > 1",
+      "source_format": "prometheus_adapter"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl057",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "sglang:token_usage{model_name=\"m\"} > 0.5",
+      "source_format": "prometheus_rules"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl058",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "avg_over_time(sglang:cache_hit_rate[5m])",
+      "source_format": "grafana"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl059",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "histogram_quantile(0.5, sum by (le) (rate(vllm:inter_token_latency_seconds_bucket[5m])))",
+      "source_format": "keda"
+    },
+    {
+      "false_positive": false,
+      "id": "ctrl060",
+      "mixed_changed": false,
+      "mixed_ok": true,
+      "new_changed": false,
+      "new_ok": true,
+      "query": "DCGM_FI_DEV_NVLINK_THROUGHPUT_BYTES_PER_SECOND > 1000",
+      "source_format": "prometheus_adapter"
+    }
+  ],
+  "false_positive_rate": 0.0,
+  "false_positives": 0,
+  "max_false_positive_rate": 0.02,
+  "minimum_controls": 50,
+  "passed": true,
+  "schema_version": 1,
+  "total": 60
+}

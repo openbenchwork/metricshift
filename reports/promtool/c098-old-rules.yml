@@ -1,0 +1,11 @@
+groups:
+- name: ms_c098
+  rules:
+  - alert: MS_c098
+    expr: max(DCGM_FI_PROF_GR_ENGINE_ACTIVE{instance=~"gpu-.*"}) by (instance) > 0.9
+    labels:
+      severity: warning
+    annotations:
+      summary: metricshift case c098
+  - record: ms_c098_sum
+    expr: sum(max(DCGM_FI_PROF_GR_ENGINE_ACTIVE{instance=~"gpu-.*"}) by (instance))

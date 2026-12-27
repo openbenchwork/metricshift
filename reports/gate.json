@@ -1,0 +1,115 @@
+{
+  "all_success_passed": true,
+  "criteria": [
+    {
+      "description": "Catalogs cover >=8 vLLM, >=4 SGLang and >=3 dcgm-exporter releases; dcgm names match shipped counter CSVs exactly.",
+      "id": "S1",
+      "observed": {
+        "dcgm_csv_exact_match": true,
+        "dcgm_csv_releases_checked": [
+          "4.10.0",
+          "4.8.4",
+          "4.9.0"
+        ],
+        "dcgm_exporter_releases": 3,
+        "sglang_releases": 6,
+        "vllm_releases": 10
+      },
+      "passed": true,
+      "threshold": {
+        "dcgm_csv_exact_match": true,
+        "dcgm_exporter_releases": ">=3",
+        "sglang_releases": ">=4",
+        "vllm_releases": ">=8"
+      }
+    },
+    {
+      "description": "Reproduce >=5 of 6 failures at pinned pre-fix commits: SkyPilot #11627, AIBrix #3730, odh #1024, llm-d #2779, llm-d-benchmark #2185, rocm-cli #77.",
+      "id": "S2",
+      "observed": {
+        "reproduced": 6,
+        "reproduced_ids": [
+          "skypilot-11627",
+          "aibrix-3730",
+          "odh-1024",
+          "llmd-2779",
+          "llmd-benchmark-2185",
+          "rocm-cli-77"
+        ],
+        "total": 6
+      },
+      "passed": true,
+      "threshold": ">=5 of 6 failures reproduced"
+    },
+    {
+      "description": ">=150 rewrite cases, >=40 with unit changes; >=98% fire identically via `promtool test rules` on old/new/mixed series.",
+      "id": "S3",
+      "observed": {
+        "identical_fire_cases": 195,
+        "identical_fire_rate": 1.0,
+        "promtool_version": "3.17.0",
+        "rewrite_cases": 195,
+        "rewrite_ids_match_promtool_results": true,
+        "unit_change_cases": 55
+      },
+      "passed": true,
+      "threshold": {
+        "identical_fire_rate": ">=0.98",
+        "rewrite_cases": ">=150",
+        "unit_change_cases": ">=40"
+      }
+    },
+    {
+      "description": "<=2% false positives on >=50 unaffected queries.",
+      "id": "S4",
+      "observed": {
+        "controls": 60,
+        "false_positive_rate": 0.0,
+        "false_positives": 0
+      },
+      "passed": true,
+      "threshold": {
+        "controls": ">=50",
+        "false_positive_rate": "<=0.02"
+      }
+    }
+  ],
+  "evidence_files": {
+    "catalog": "reports/catalog.json",
+    "k2": "reports/holdout_results.json, reports/holdout_manifest.json",
+    "s1": "reports/s1_catalog_check.json",
+    "s2": "reports/repro.json",
+    "s3": "reports/rewrites.json, reports/promtool_results.json, reports/promtool/",
+    "s4": "reports/controls.json"
+  },
+  "gate_passed": true,
+  "gate_source": "GATE.md (batch-09-selected.md metricshift pre-registered gate)",
+  "holdout_hash_valid": true,
+  "kill_criteria": [
+    {
+      "description": "Fewer than 4 failures reproduce.",
+      "id": "K1",
+      "observed": {
+        "reproduced": 6,
+        "total": 6
+      },
+      "triggered": false
+    },
+    {
+      "description": "Any holdout rewrite marked safe changes when an alert fires.",
+      "id": "K2",
+      "observed": {
+        "holdout_hash_matches_file": true,
+        "holdout_sha256": "638c8e4b15b2a34e2096dfbca9a682c17ad5d46236d0f60744d0750e67819007",
+        "holdout_total": 20,
+        "safe_change_ids": [],
+        "safe_changes": 0,
+        "safe_rewrites": 19
+      },
+      "triggered": false
+    }
+  ],
+  "kill_triggered": false,
+  "project": "metricshift",
+  "schema_version": 1
+}

@@ -1,0 +1,19 @@
+rule_files:
+- rules.yml
+evaluation_interval: 1m
+tests:
+- name: c195-new
+  interval: 1m
+  input_series:
+  - series: DCGM_FI_DEV_GPU_TEMP_CELSIUS{DCGM_FI_SYSTEM_DRIVER_VERSION="550.54",instance="gpu-1"}
+    values: 25 25 25 25 25 25 25 25 25 25 25
+  alert_rule_test:
+  - eval_time: 10m
+    alertname: MS_c195
+    exp_alerts: []
+  promql_expr_test:
+  - expr: ms_c195_sum
+    eval_time: 10m
+    exp_samples:
+    - labels: ms_c195_sum
+      value: 25.0
