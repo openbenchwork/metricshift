@@ -10,6 +10,8 @@ import shutil
 import sys
 import tarfile
 import tempfile
+import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -33,20 +35,32 @@ def _download(url: str, dest: Path, expected_sha: str) -> None:
     if dest.exists() and sha256_file(dest) == expected_sha:
         return
     tmp = dest.with_suffix(dest.suffix + ".part")
-    req = urllib.request.Request(url, headers={"User-Agent": "metricshift-fetch/0.1"})
-    digest = hashlib.sha256()
-    with urllib.request.urlopen(req, timeout=120) as resp, open(tmp, "wb") as fh:
-        while True:
-            chunk = resp.read(1 << 16)
-            if not chunk:
+    last_error: Exception | None = None
+    for attempt in range(6):
+        req = urllib.request.Request(url, headers={"User-Agent": "metricshift-fetch/0.1"})
+        digest = hashlib.sha256()
+        try:
+            with urllib.request.urlopen(req, timeout=120) as resp, open(tmp, "wb") as fh:
+                while True:
+                    chunk = resp.read(1 << 16)
+                    if not chunk:
+                        break
+                    fh.write(chunk)
+                    digest.update(chunk)
+        except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError, ConnectionError) as exc:
+            last_error = exc
+            tmp.unlink(missing_ok=True)
+            if attempt == 5:
                 break
-            fh.write(chunk)
-            digest.update(chunk)
-    got = digest.hexdigest()
-    if got != expected_sha:
-        tmp.unlink(missing_ok=True)
-        raise SystemExit(f"sha256 mismatch for {url}: expected {expected_sha}, got {got}")
-    tmp.replace(dest)
+            time.sleep(min(2**attempt, 16))
+            continue
+        got = digest.hexdigest()
+        if got != expected_sha:
+            tmp.unlink(missing_ok=True)
+            raise SystemExit(f"sha256 mismatch for {url}: expected {expected_sha}, got {got}")
+        tmp.replace(dest)
+        return
+    raise SystemExit(f"download failed for {url}: {last_error}")
 
 
 def fetch(verbose: bool = True) -> dict:
